@@ -18,7 +18,7 @@ No account, no tracking, no server: your subscriptions live on your phone, and b
 
 ## Download
 
-Get the latest signed APKs from [Releases](https://github.com/sunrisewestern/PodListener/releases/latest):
+Get the latest signed APKs from [Releases](https://github.com/cxxtms/PodListener/releases/latest):
 
 - `PodListener-<version>.apk`: the phone app (Android 8.0+)
 - `PodListener-Wear-<version>.apk`: the watch app (Wear OS 4+), optional

@@ -460,7 +460,7 @@ class AppUpdater(
         private const val KEY_LAST_CHECK = "last_check"
         private const val CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000L
         private const val NO_SESSION = -1
-        const val LATEST_RELEASE_URL = "https://api.github.com/repos/sunrisewestern/PodListener/releases/latest"
-        const val RELEASES_PAGE_URL = "https://github.com/sunrisewestern/PodListener/releases/latest"
+        const val LATEST_RELEASE_URL = "https://api.github.com/repos/cxxtms/PodListener/releases/latest"
+        const val RELEASES_PAGE_URL = "https://github.com/cxxtms/PodListener/releases/latest"
     }
 }
